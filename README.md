@@ -71,6 +71,8 @@ These tools work with Rattle code. Their implementations use other languages.
 
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) — Compare two revisions for weaker guarantees and newly trusted assumptions. The Python scanner can miss indirect changes. Only the optional proof mode invokes Rattle. [Source](https://github.com/dhruvildarji/rattle-audit/blob/main/rattle_audit/__main__.py)
 - [rattlekit](https://github.com/ohernandezdev/rattlekit) — Navigate Rattle definitions and view proof goals in an editor with language server support. Compiler diagnostics require a working Rattle setup. [Source](https://github.com/ohernandezdev/rattlekit/blob/main/crates/rattlekit-core/src/lib.rs)
+- [contract-diff](https://github.com/Zdgsd/rattle-pm/tree/main/contract-diff) — Diffs two AnTT proofs and reports which proof obligations changed or weakened between releases. Only compares proof structure; does not judge which proof is stronger. [Source](https://github.com/Zdgsd/rattle-pm/tree/main/contract-diff)
+- [contract-mutate-rt](https://github.com/Zdgsd/rattle-pm/tree/main/contract-mutate-rt) — Plants 288 mutants into rattle-json's verified functions and reports which ones the contracts catch. Measures contract strength, not implementation correctness. [Source](https://github.com/Zdgsd/rattle-pm/tree/main/contract-mutate-rt)
 
 <!-- projects:end -->
 
